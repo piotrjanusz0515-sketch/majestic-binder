@@ -1,0 +1,8 @@
+*.bin
+*.json
+*.log*
+*.tmp
+*.new
+background.txt
+backup_update/
+__pycache__/
